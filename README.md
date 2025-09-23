@@ -57,5 +57,4 @@ The app can identify the following rice leaf conditions:
 
 ## 🗄️ Acknowledgement 
 
-Thanks to BIMA (Ministry of Education and Science) for funding this research under contract number B/003/UN46.1/PT.01.03/
-BIMA/PL/2025
+Thanks to BIMA (Ministry of Education and Science) for funding this research under contract number B/003/UN46.1/PT.01.03/BIMA/PL/2025
