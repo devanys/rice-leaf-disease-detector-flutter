@@ -55,3 +55,7 @@ The app can identify the following rice leaf conditions:
 **https://colab.research.google.com/drive/1TpPNVuus9liP2qMGzTFFY6cBOTc4xIpH?usp=sharing**
 ![image](https://github.com/user-attachments/assets/e180e940-b1aa-428b-83bb-590b2b1433be)
 
+## 🗄️ Acknowledgement 
+
+Thanks to BIMA (Ministry of Education and Science) for funding this research under contract number B/003/UN46.1/PT.01.03/
+BIMA/PL/2025
